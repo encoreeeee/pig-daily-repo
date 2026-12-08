@@ -1,0 +1,30 @@
+[
+    {
+        "Author":  "pig",
+        "Name":  "pig daily",
+        "InternalName":  "AutoRotation",
+        "AssemblyVersion":  "1.0.1.0",
+        "Description":  "FF14 7.x 纯本地免验证综合插件：21职业循环、自动躲圈、金碟刷币、潜水艇双模式收发、副本辅助与录屏假名。",
+        "Punchline":  "免验证纯本地 · 全职业与日常工具",
+        "ApplicableVersion":  "any",
+        "Tags":  [
+                     "daily",
+                     "gold saucer",
+                     "submarine"
+                 ],
+        "DalamudApiLevel":  15,
+        "LoadRequiredState":  0,
+        "LoadSync":  false,
+        "CanUnloadAsync":  false,
+        "LoadPriority":  0,
+        "IsHide":  false,
+        "IsTestingExclusive":  false,
+        "AcceptsFeedback":  true,
+        "RepoUrl":  "https://github.com/encoreeeee/pig-daily-repo",
+        "IconUrl":  "https://raw.githubusercontent.com/encoreeeee/pig-daily-repo/main/icon.png",
+        "DownloadLinkInstall":  "https://github.com/encoreeeee/pig-daily-repo/releases/download/v1.0.1/latest.zip",
+        "DownloadLinkTesting":  "https://github.com/encoreeeee/pig-daily-repo/releases/download/v1.0.1/latest.zip",
+        "DownloadLinkUpdate":  "https://github.com/encoreeeee/pig-daily-repo/releases/download/v1.0.1/latest.zip",
+        "LastUpdate":  1796706680
+    }
+]
