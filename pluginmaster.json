@@ -3,8 +3,8 @@
         "Author": "pig",
         "Name": "pig daily",
         "InternalName": "AutoRotation",
-        "AssemblyVersion": "1.0.2.0",
-        "Description": "FF14 7.x 纯本地免验证综合插件：21职业循环、BossMod机制躲避联动、金碟刷币、潜水艇双模式收发、背包整理与全雇员分类分拣、一键收发雇员探险、房屋仓库家具入库、G18巡梦金库捡袋子与录屏假名。",
+        "AssemblyVersion": "1.0.3.0",
+        "Description": "FF14 7.x 纯本地免验证综合插件：21职业循环、BossMod Reborn 机制躲避联动、金碟刷币、潜水艇双模式收发、背包整理与全雇员分类分拣、一键收发雇员探险（默认18小时探索委托）、房屋仓库家具入库、G18巡梦金库捡袋子与录屏假名。",
         "Punchline": "免验证纯本地 · 全职业与日常工具",
         "ApplicableVersion": "any",
         "Tags": [
@@ -24,9 +24,9 @@
         "AcceptsFeedback": true,
         "RepoUrl": "https://github.com/encoreeeee/pig-daily-repo",
         "IconUrl": "https://raw.githubusercontent.com/encoreeeee/pig-daily-repo/main/icon.png",
-        "DownloadLinkInstall": "https://github.com/encoreeeee/pig-daily-repo/releases/download/v1.0.2/latest.zip",
-        "DownloadLinkTesting": "https://github.com/encoreeeee/pig-daily-repo/releases/download/v1.0.2/latest.zip",
-        "DownloadLinkUpdate": "https://github.com/encoreeeee/pig-daily-repo/releases/download/v1.0.2/latest.zip",
-        "LastUpdate": 1796742600
+        "DownloadLinkInstall": "https://github.com/encoreeeee/pig-daily-repo/releases/download/v1.0.3/latest.zip",
+        "DownloadLinkTesting": "https://github.com/encoreeeee/pig-daily-repo/releases/download/v1.0.3/latest.zip",
+        "DownloadLinkUpdate": "https://github.com/encoreeeee/pig-daily-repo/releases/download/v1.0.3/latest.zip",
+        "LastUpdate": 1796793174
     }
 ]
